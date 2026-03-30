@@ -39,6 +39,9 @@ LoRA adaptation layers
 Progressive QAT schedule (FP32 → INT8 → INT4)
 Confidence head with [WAIT] token budget forcing
 
+Benchmark Walkthrough Link:
+https://youtu.be/c6msp9bImzk?si=HcUi4rf2Q6i3XNJI
+
 Author
 Junai Felix — Independent AI Researcher · Gros Islet, Saint Lucia
 BSc Computer Networks & Cybersecurity · Monroe University
